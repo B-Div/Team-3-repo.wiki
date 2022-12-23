@@ -3,7 +3,7 @@ Welcome to the Team-3-repo wiki!
 ## Need Statement : design a automatic stamping machine
 
 ## 1.1 QUESTION AND ANSWERS:
-                                                   Table 1:Question and Answers .
+                                                   Table 1: Question and Answers.
 |Sl.No| Question| Answers| Objectives/Constraints/Functions|
 |--|--------|-------|---------------------------------|
 |1| Good morning,we want automatic stamping machine |good morning|
