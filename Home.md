@@ -1,0 +1,23 @@
+Welcome to the Team-3-repo wiki!
+# Automatic stamping Machine :
+## Need Statement : design a automatic stamping machine
+
+## 1.1 QUESTION AND ANSWERS:
+                                                   Table 1:Question and Answers .
+|Sl.No| Question| Answers| Objectives/Constraints/Functions|
+|--|--------|-------|---------------------------------|
+|1| Good morning,we want automatic stamping machine |good morning|
+|2|which type of machine you require?|we require semiautomatic |objective
+|3|what is your budget?|below 5000rs|constraint
+|4|When do you   require this machine?|within 3 months| constraint
+|5|who many   papers should it  stamp per minute?|it should stamp 3-4 papers per min |objective
+|6|what  should be its dimension?|it must be 2 *2 *2 ft| constraint
+|7|which colour should it stamp?|it should stamp blue colour |objective
+|8|What should be the size of the paper?|The paper should be of A-5 sheet |objective
+|9|what must be the size of stamp?|it must be 25*20mm|constraint
+|10|should it work on electricity or battery?|on electricity|function
+|11|it must be   portable or fixed| portable| objective
+|12|what is  weight of a machine?|5 kg| constraint
+|13|how much power it consume?|it consume 4kw|constraint
+
+	
