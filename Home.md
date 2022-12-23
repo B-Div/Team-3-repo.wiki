@@ -20,4 +20,3 @@ Welcome to the Team-3-repo wiki!
 |12|what is  weight of a machine?|5 kg| constraint
 |13|how much power it consume?|it consume 4kw|constraint
 
-	
