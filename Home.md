@@ -32,3 +32,13 @@
 |12|what is  weight of a machine?|5 kg| constraint
 |13|how much power it consume?|it consume 4kw|constraint
 
+
+### 1.2.  MORPHOLOGICAL CHART
+|SR.NO|SUBFUCTIONS|MEANS 1|MEANS 2|MEANS 3|
+|-----|-----------|--------------|----------------|--------------|
+|1|Release paper|converyor belt|rotating mover|rolling converyor|
+|2|hold paper|holder clip|clippers|two rubber rollels|
+|3|ink storage|ink pad|container|          |
+|4|stamping|stainless|copper|brass|
+|5|scence paper|infrated sensor|ultrasonic sensor|proximity sensor|
+|6|process complete indication|led indicator|led screen|speaker|
