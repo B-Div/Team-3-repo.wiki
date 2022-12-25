@@ -42,3 +42,12 @@
 |4|stamping|stainless|copper|brass|
 |5|scence paper|infrated sensor|ultrasonic sensor|proximity sensor|
 |6|process complete indication|led indicator|led screen|speaker|
+
+
+### 1.3.  SELECTION OF MEANS FOR EACH CONCEPTS
+|SUBFUCTIONS|CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT4|
+|------------|----------|----------|-----------|-----------|
+|1|
+|2|
+|3|
+|4|
