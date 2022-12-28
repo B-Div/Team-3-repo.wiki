@@ -15,7 +15,7 @@
 
 ## Need Statement : design a automatic stamping machine
 
-# 1. Problem Definition
+# 1. Problem Definition:
 
 ## 1.1 QUESTION AND ANSWERS:
                                                    Table 1: Question and Answers.
