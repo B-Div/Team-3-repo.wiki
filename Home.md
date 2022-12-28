@@ -61,4 +61,46 @@ Step 1: Prepare a list of design objectives
 Problem definition version 1.1 :-
 Design a semi-automatic stamping machine, which is able to do accurate and hygienic stamping process ,it should be portable and user-friendly
 
+#  1.4 Identify constraints
+
+Step 1: Prepare a list of design constraints
+   
+     Table 4: Identified Constraints
+
+|Sl.No | Constraints|
+|-- | --|
+|1 | Cost of the machine should be within Rs-5000
+|2 | Dimensions 2*2*2 ft
+|3 | Machine should stamp at least 4 papers per minute.
+|4 | within three months
+|5 | stamp size 25*20mm
+|6 | weight 5 kg
+|7 | consume 4kw
+
+Problem definition version 1.2 :-
+Design a semi-automatic bottle stamping machine, which is able to do accurate and hygienic stamping process, it should be portable and user friendly Machine must not exceed the dimension of2*2*2 ft , should be able to stamp at least 4 stamps (each A5 sheet) per minute, budget to build should not exceed Rs.5000 .
+
+# 1.5 Establish Functions
+
+Step 1: Prepare a list of design functions
+
+       Table 5: Identified Functions
+
+Sl.No | Functions
+|-- | --|
+|1 | stamp the paper.
+|2 | stamping is done clean and tightly to ensure safety.
+|3 | indicate that process has been completed to the user
+|4 | Detect the paper
+
+Problem definition version 1.3 :-
+Design a semi-automatic bottle stamping machine, which is able to do accurate and hygienic stamping process, it should be portable and user-friendly. Machine must not exceed the dimension of 2*2*2 feet, should be able to stamp at least paper (each A5 sheet) per minute, budget to build should not exceed Rs. 5000 . Machine should indicate the user after stamping process is completed and should not do stamp in case if paper is empty(Detect the paper)
+
+
+
+
+
+
+
+
 
