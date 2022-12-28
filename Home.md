@@ -1,10 +1,10 @@
-  MENTOR:
+ # MENTOR:
 
 
 ![](https://github.com/B-Div/Team-3-repo/blob/main/Screenshot_20221224_205840.png)
 
 
-  UMA. PATIL 
+ # UMA. PATIL 
 |SL.No|ROLL.No|NAME|PHOTO|ADDRESS|HOBBIES|
 |-----|-------|----|-----|-------|-------|
 |01|204|ANIKET.PATIL|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_145638.png)|YELLUR|PLAYING GAMES|
@@ -32,13 +32,33 @@
 |12|what is  weight of a machine?|5 kg| constraint
 |13|how much power it consume?|it consume 4kw|constraint
 
+# 1.2 Basic Survey and requirements:
 
-### 1.2.  MORPHOLOGICAL CHART
-|SR.NO|SUBFUCTIONS|MEANS 1|MEANS 2|MEANS 3|
-|-----|-----------|--------------|----------------|--------------|
-|1|Release paper|converyor belt|rotating mover|rolling converyor|
-|2|hold paper|holder clip|clippers|two rubber rollels|
-|3|ink storage|ink pad|container|          |
-|4|stamping|stainless|copper|brass|
-|5|scence paper|infrated sensor|ultrasonic sensor|proximity sensor|
-|6|process complete indication|led indicator|led screen|speaker|
+Table 2: Observation from a literature survey
+
+|Sl.No | Observation from Surveys | Requirements
+|------|--------------------------|-------------|
+|1 | Weight of Machine | It should be easy to carry and transportable
+|2 | No of operations | The machine should work fine for at least 8 to 10 attempts
+|3 | Cost | Machine should be built with minimum budget
+|4 | No of paper to be stamped | The machine should stamp 5 paper per minute
+|5 | Materials to be used | Materials used to build, must be non toxic and light weight
+
+# 1.3 Identifying Client's Objectives:
+
+Step 1: Prepare a list of design objectives
+
+ Table 3: Objectives identified
+
+|Sl.No | Objectives|
+|-----| -----------|
+|1 | Machine should be Semi-automatic.
+|2 | Machine should be portable.
+|3 | Machine should be hygienic.
+|4 | Machine should be User-friendly.
+|5|stamp on A5 size paper
+
+Problem definition version 1.1 :-
+Design a semi-automatic stamping machine, which is able to do accurate and hygienic stamping process ,it should be portable and user-friendly
+
+
