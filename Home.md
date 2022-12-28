@@ -21,16 +21,16 @@
                                                    Table 1: Question and Answers.
 |Sl.No| Question| Answers| Objectives/Constraints/Functions|
 |--|--------|-------|---------------------------------|
-|1| Good morning,we want automatic stamping machine |good morning|
+|1| Good morning, we want automatic stamping machine |good morning|
 |2|which type of machine you require?|we require semiautomatic |objective
 |3|what is your budget?|below 5000rs|constraint
 |4|When do you   require this machine?|within 3 months| constraint
 |5|who many   papers should it  stamp per minute?|it should stamp 3-4 papers per min |objective
 |6|what  should be its dimension?|it must be 2 *2 *2 ft| constraint
-|7|which colour should it stamp?|it should stamp blue colour |objective
+|7|which color should it stamp?|it should stamp blue color |objective
 |8|What should be the size of the paper?|The paper should be of A-5 sheet |objective
 |9|what must be the size of stamp?|it must be 25*20mm|constraint
-|10|should it work on electricity or battery?|on electricity|function
+|10|should it work on electricity or battery?|on electricity |function
 |11|it must be   portable or fixed| portable| objective
 |12|what is  weight of a machine?|5 kg| constraint
 |13|how much power it consume?|it consume 4kw|constraint
@@ -73,7 +73,7 @@ Step 1: Prepare a list of design constraints
 |Sl.No | Constraints|
 |-- | --|
 |1 | Cost of the machine should be within Rs-5000
-|2 | Dimensions 2*2*2 ft
+|2 | Dimensions 2*2*2 ft.
 |3 | Machine should stamp at least 4 papers per minute.
 |4 | within three months
 |5 | stamp size 25*20mm
@@ -81,7 +81,7 @@ Step 1: Prepare a list of design constraints
 |7 | consume 4kw
 
 Problem definition version 1.2 :-
-Design a semi-automatic bottle stamping machine, which is able to do accurate and hygienic stamping process, it should be portable and user friendly Machine must not exceed the dimension of2*2*2 ft , should be able to stamp at least 4 stamps (each A5 sheet) per minute, budget to build should not exceed Rs.5000 .
+Design a semi-automatic bottle stamping machine, which is able to do accurate and hygienic stamping process, it should be portable and user friendly Machine must not exceed the dimension of2 cubic ft. , should be able to stamp at least 4 stamps (each A5 sheet) per minute, budget to build should not exceed Rs.5000 .
 
 # 1.5 Establish Functions
 
@@ -97,7 +97,7 @@ Sl.No | Functions
 |4 | Detect the paper
 
 Problem definition version 1.3 :-
-Design a semi-automatic bottle stamping machine, which is able to do accurate and hygienic stamping process, it should be portable and user-friendly. Machine must not exceed the dimension of 2*2*2 feet, should be able to stamp at least paper (each A5 sheet) per minute, budget to build should not exceed Rs. 5000 . Machine should indicate the user after stamping process is completed and should not do stamp in case if paper is empty(Detect the paper)
+Design a semi-automatic bottle stamping machine, which is able to do accurate and hygienic stamping process, it should be portable and user-friendly. Machine must not exceed the dimension of 2 cubic feet, should be able to stamp at least paper (each A5 sheet) per minute, budget to build should not exceed Rs. 5000 . Machine should indicate the user after stamping process is completed and should not do stamp in case if paper is empty(Detect the paper)
 
 
 
