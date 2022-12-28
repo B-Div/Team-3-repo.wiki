@@ -62,15 +62,20 @@ Task 2 : Pugh chart for the 4 alternative designs shown in figures
 
 2.6.1 Concept 1:
 
+![Screenshot 2022-12-28 201725](https://user-images.githubusercontent.com/120453677/209829670-6a4d9979-f7fa-4f43-b6ea-63419be175e4.png)
+
 
 2.6.2 Concept 2:
 
+![2](https://user-images.githubusercontent.com/120453677/209830187-ff38c5a2-70a1-4bda-988a-1668e7420d07.png)
 
 2.6.3 Concept 3:
 
+![Screenshot 2022-12-28 202434 3](https://user-images.githubusercontent.com/120453677/209830568-4a7443cb-a372-4352-a02d-b5ef789765cc.png)
 
 2.6.4 Concept 4:
 
+![Screenshot 2022-12-28 202631 4](https://user-images.githubusercontent.com/120453677/209830797-9e08e153-4289-4069-9642-5b98ab155c70.png)
 
 
 
