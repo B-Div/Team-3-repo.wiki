@@ -12,7 +12,10 @@
 |03|210|NIRANJAN.J.|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_145614.png)|BELAGAVI|DRAWING, PAINTING|
 |04|207|INZAMAM IMTIYAZ GHORI|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_183449.png)|MANTESH NAGAR|BIKE RIDING|
 # Automatic stamping Machine :
+
 ## Need Statement : design a automatic stamping machine
+
+# 1. Problem Definition
 
 ## 1.1 QUESTION AND ANSWERS:
                                                    Table 1: Question and Answers.
