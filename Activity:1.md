@@ -14,10 +14,11 @@
 |12||release the stamped paper
 |13||indication that process is completed
 
-
+# 2.2 Function tree
 
 ![](https://github.com/B-Div/Team-3-repo/blob/main/Screenshot_20221223_215510.png)
 
+ # 2.3 Functional Clustering
 
 
  # 2.4 Sub Systems Identified:
