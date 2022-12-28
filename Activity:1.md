@@ -16,6 +16,10 @@
 
 
 
+![](https://github.com/B-Div/Team-3-repo/blob/main/Screenshot_20221223_215510.png)
+
+
+
  # 2.4 Sub Systems Identified:
 1.Bottle Handling Unit.
 
