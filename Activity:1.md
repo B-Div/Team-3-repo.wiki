@@ -19,7 +19,8 @@
 ![](https://github.com/B-Div/Team-3-repo/blob/main/Screenshot_20221223_215510.png)
 
  # 2.3 Functional Clustering:
-![FUNCTION CLUSTERING](https://user-images.githubusercontent.com/120453677/209821837-30266a34-f63f-4370-94c2-ef9dd6c51217.png)
+![CLUSTERING](https://user-images.githubusercontent.com/120453677/209825758-8ee29ad5-4150-4309-b037-856e4cd9fae3.png)
+
 
  # 2.4 Sub Systems Identified:
 1.Bottle Handling Unit.
@@ -55,7 +56,22 @@ Task 2 : Pugh chart for the 4 alternative designs shown in figures
 |Cost | 5 | DATUM | + | -- | -
 |Score(+) |   |   | 39 | 35 | 26
 |Score (-) |   |   | 8 | 16 | 18
-|Total |   | 0 | 31 | 19 | 8
+|Total |   | 0 | 31 | 19 | 8 
+
+# 2.6 Concept Generation:
+
+2.6.1 Concept 1:
+
+
+2.6.2 Concept 2:
+
+
+2.6.3 Concept 3:
+
+
+2.6.4 Concept 4:
+
+
 
 
 
