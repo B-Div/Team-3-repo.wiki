@@ -19,7 +19,7 @@
 ![](https://github.com/B-Div/Team-3-repo/blob/main/Screenshot_20221223_215510.png)
 
  # 2.3 Functional Clustering
-
+https://github.com/B-Div/Team-3-repo/blob/eb52d9973efe8be03496e760589bf62a60ee9b3a/FUNCTION%20CLUSTERING.docx
 
  # 2.4 Sub Systems Identified:
 1.Bottle Handling Unit.
