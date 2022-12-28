@@ -13,3 +13,24 @@
 |11||move stamped paper to withdrawal section
 |12||release the stamped paper
 |13||indication that process is completed
+
+
+
+ # 2.4 Sub Systems Identified:
+1.Bottle Handling Unit.
+
+2.Cap Handling Unit.
+
+3.Interface Unit.
+
+4.Casing.
+
+# 2.5 Establishing Means –Morphological Chart:
+|SR.NO|SUBFUCTIONS|MEANS 1|MEANS 2|MEANS 3|
+|-----|-----------|--------------|----------------|--------------|
+|1|Release paper |conveyor belt |rotating mover |rolling conveyor|
+|2|hold paper |holder clip |clippers |two rubber rollers|
+|3|ink storage |ink pad |container|          |
+|4|stamping|stainless|copper|brass|
+|5|scence paper |infracted sensor |ultrasonic sensor |proximity sensor|
+|6|process complete indication |led indicator |led screen |speaker|
