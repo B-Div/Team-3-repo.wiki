@@ -10,7 +10,7 @@
 |01|204|ANIKET.PATIL|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_145638.png)|YELLUR|PLAYING GAMES|
 |02|227|NIVEDITA.KAMBLE|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_145606.png)|NIPANI|TRAVELLING|READING|
 |03|210|NIRANJAN.J.|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_145614.png)|BELAGAVI|DRAWING, PAINTING|
-|04|207|INZAMAM IMTIYAZ GHORI|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_183449.png)|MANTESH NAGAR|BIKE RIDING|
+|04|207|INZAMAM IMTIYAZ GHORI|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_183449.png)|BELGAVI|BIKE RIDING|
 # Automatic stamping Machine :
 
 ## Need Statement: KLE.DR MSSCET needs an automatic or semiautomatic system to stamp the college seal as well as signature of authorized person on certificates to be issued to the winning and participants of Invento a National level Tech fiesta.
