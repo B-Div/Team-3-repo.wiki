@@ -21,19 +21,18 @@
                                                    Table 1: Question and Answers.
 |Sl.No| Question| Answers| Objectives/Constraints/Functions|
 |--|--------|-------|---------------------------------|
-|1| Good morning, we want  stamping machine |good morning|
-|2|which type of machine you require?|we require semiautomatic |objective
-|3|what is your budget?|below 5000rs|constraint
-|4|When do you   require this machine?|within 3 months| constraint
-|5|who many   papers should it  stamp per minute?|it should stamp 3-4 papers per min |objective
-|6|what  should be its dimension?|it must be 2 *2 *2 ft| constraint
-|7|which color should it stamp?|it should stamp blue color |objective
-|8|What should be the size of the paper?|The paper should be of A-5 sheet |objective
-|9|what must be the size of stamp?|it must be 25*20mm|constraint
-|10|should it work on electricity or battery?|on  both electricity and battery|function
-|11|it must be   portable or fixed| portable| objective
-|12|what is  weight of a machine?|5 kg| constraint
-|13|how much power it consume?|it consume 4kw|constraint
+|1| Good morning, we want  stamping machine ||
+|2|what kind of machine  do you require?|we require semiautomatic |objective
+|3|what should be the budget of the machine?|below 5000rs|constraint
+|4|how many papers it should stamp per minute?| 3-4 papers per min |constraint
+|5|what  should be the size of the machine?| 2 *2 *2 ft| constraint
+|6|which color it should stamp?| blue color |constraint
+|7|What should be the size of the paper?|A-5 sheet |constraint
+|8|what must be the size of stamp?|25*20mm|constraint
+|9|should it work on electricity or battery?|on  both electricity and battery |function
+|10|it must be   portable or fixed| portable| objective
+|11|what is  weight of a machine?|5 kg| constraint
+|12|When do you require delivery?|within 3 months| constraint
 
 # 1.2 Basic Survey and requirements:
 
