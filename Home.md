@@ -30,7 +30,7 @@
 |7|which color should it stamp?|it should stamp blue color |objective
 |8|What should be the size of the paper?|The paper should be of A-5 sheet |objective
 |9|what must be the size of stamp?|it must be 25*20mm|constraint
-|10|should it work on electricity or battery?|on electricity |function
+|10|should it work on electricity or battery?|on  both electricity and battery|function
 |11|it must be   portable or fixed| portable| objective
 |12|what is  weight of a machine?|5 kg| constraint
 |13|how much power it consume?|it consume 4kw|constraint
