@@ -13,7 +13,7 @@
 |04|207|INZAMAM IMTIYAZ GHORI|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_183449.png)|MANTESH NAGAR|BIKE RIDING|
 # Automatic stamping Machine :
 
-## Need Statement : design a automatic stamping machine
+## Need Statement: KLE.DR MSSCET needs an automatic or semiautomatic system to stamp the college seal as well as signature of authorized person on certificates to be issued to the winning and participants of Invento a National level Tecch fiesta.
 
 # 1. Problem Definition:
 
