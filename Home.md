@@ -21,7 +21,7 @@
                                                    Table 1: Question and Answers.
 |Sl.No| Question| Answers| Objectives/Constraints/Functions|
 |--|--------|-------|---------------------------------|
-|1| Good morning, we want automatic stamping machine |good morning|
+|1| Good morning, we want  stamping machine |good morning|
 |2|which type of machine you require?|we require semiautomatic |objective
 |3|what is your budget?|below 5000rs|constraint
 |4|When do you   require this machine?|within 3 months| constraint
