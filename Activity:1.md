@@ -23,9 +23,9 @@
 
 
  # 2.4 Sub Systems Identified:
-1.Bottle Handling Unit.
+1.paper handling Unit.
 
-2.Cap Handling Unit.
+2 stamp Handling Unit.
 
 3.Interface Unit.
 
