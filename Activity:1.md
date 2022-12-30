@@ -37,8 +37,8 @@
 |1|Release paper |conveyor belt||rotating mover |rolling conveyor|
 |2|hold paper |holder clip |clippers |two rubber rollers|
 |3|ink storage |ink pad |container|          |
-|4|stamping|stainless|copper|brass|
-|5|scence paper |infracted sensor |ultrasonic sensor |proximity sensor|
+|4|stamping|rubber|copper|brass|
+|5|sense paper |infracted sensor |ultrasonic sensor |proximity sensor|
 |6|process complete indication |led indicator |led screen |speaker|
 
 
