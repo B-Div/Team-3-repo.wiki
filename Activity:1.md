@@ -77,6 +77,10 @@
 |Total |   | 0 | 31 | 19 | 8 
 
 
+# CONCEPT SELECTION : ON BASES OF PUGH CHART WE HAVE SELECTED DESIGN 2
+![2](https://user-images.githubusercontent.com/120453677/209830187-ff38c5a2-70a1-4bda-988a-1668e7420d07.png)
+
+
 
 
 
