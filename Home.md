@@ -81,7 +81,7 @@ Step 1: Prepare a list of design constraints
 |7 | consume 4kw
 
 Problem definition version 1.2 :-
-Design a semi-automatic paper stamping machine, which is able to do accurate and hygienic stamping process, it should be portable and user friendly Machine must not exceed the dimension of2 cubic ft. , should be able to stamp at least 4 stamps (each A5 sheet) per minute, budget to build should not exceed Rs.5000 .
+Design a semi-automatic paper stamping machine, which is able to do  and hygienic stamping process, it should be portable and user friendly Machine must not exceed the dimension of2 cubic ft. , should be able to stamp at least 4 stamps (each A5 sheet) per minute, budget to build should not exceed Rs.5000 .
 
 # 1.5 Establish Functions
 
