@@ -34,7 +34,7 @@
 # 2.5 Establishing Means –Morphological Chart:
 |SR.NO|SUBFUCTIONS|MEANS 1|MEANS 2|MEANS 3|
 |-----|-----------|--------------|----------------|--------------|
-|1|Release paper |conveyor belt |rotating mover |rolling conveyor|
+|1|Release paper |conveyor belt||rotating mover |rolling conveyor|
 |2|hold paper |holder clip |clippers |two rubber rollers|
 |3|ink storage |ink pad |container|          |
 |4|stamping|stainless|copper|brass|
