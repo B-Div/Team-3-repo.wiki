@@ -72,7 +72,7 @@ Step 1: Prepare a list of design constraints
 |Sl.No | Constraints|
 |-- | --|
 |1 | Cost of the machine should be within Rs-5000
-|2 | Dimensions 2*2*2 ft.
+|2 | Dimensions 2 * 2 * 2 ft.
 |3 | Machine should stamp at least 4 papers per minute.
 |4 | within three months
 |5 | stamp size 25*20mm
