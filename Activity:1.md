@@ -51,8 +51,7 @@
 
 2.6.2 Design  2:
 
-![2](https://user-images.githubusercontent.com/120453677/209830187-ff38c5a2-70a1-4bda-988a-1668e7420d07.png)
-
+![image](https://user-images.githubusercontent.com/120453677/219553360-bc6ac7b8-51ae-4d19-a3aa-a00b6b69fb03.png)
 2.6.3 Design  3:
 
 ![Screenshot 2022-12-28 202434 3](https://user-images.githubusercontent.com/120453677/209830568-4a7443cb-a372-4352-a02d-b5ef789765cc.png)
@@ -78,8 +77,7 @@
 
 
 # CONCEPT SELECTION : ON BASES OF PUGH CHART WE HAVE SELECTED DESIGN 2
-![2](https://user-images.githubusercontent.com/120453677/209830187-ff38c5a2-70a1-4bda-988a-1668e7420d07.png)
-
+![image](https://user-images.githubusercontent.com/120453677/219553411-766f0e34-33d7-4436-a2fc-37d8a7b3e2dd.png)
 
 
 
