@@ -62,7 +62,7 @@ Step 1: Prepare a list of design objectives
 |2 | Machine should be portable.
 |3 | Machine should be hygienic.
 |4 | Machine should be User-friendly.
-|5|stamp on A5 size paper
+|5|stamp on A5 size paper.
 
 Problem definition version 1.1 :-
 Design a semi-automatic stamping machine, which is able to do  and hygienic stamping process ,it should be portable and user-friendly ,and  should be able to stamp on A 5 SHEET
