@@ -36,7 +36,7 @@ Yearly carbon footprint=203.67×0.82
 P=2ΠNT/60                                                                                                                                                           
 P=2×3.142π60×1.7787/60                                                                                                                                       
 p=11.1773508W  
-## energy
+## EMBOIDED ENERGY CALCULATIONS
 |Consumables | Specification as per BOM | QTY | Total | Unit Emboided energy | total emboided energy
 |-- | -- | -- | -- | -- | --
 | |   length (m) ---   width (m) ---  thickness (m) ---  volume (m^3) ---  weight (kg)|volume(m^3) --- weight(kg)|MJ/m^3 --- MJ/kg |MJ|
