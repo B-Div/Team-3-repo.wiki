@@ -8,4 +8,4 @@
 ![image](https://user-images.githubusercontent.com/120453677/219247048-e1cc7f0c-3d4f-4bc9-9369-8ed8def0bdff.png)
 ## SPRINT 2
 ### CIRCUIT SIMULATION
-![image](https://user-images.githubusercontent.com/120453677/219248490-b4659c01-2a9c-4f51-b988-5937b090f99d.png)
+![Screenshot_20230301_192038](https://user-images.githubusercontent.com/120453677/222629109-a6bac1f9-837e-4dd7-bb92-413346d6e258.png)
