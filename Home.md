@@ -8,7 +8,7 @@
 
 
 
- # DR SATEESH HOSAMANE
+ # DR.SATEESH HOSAMANE
 |SL.No|ROLL.No|NAME|PHOTO|ADDRESS|HOBBIES|
 |-----|-------|----|-----|-------|-------|
 |01|204|ANIKET.PATIL|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_145638.png)|YELLUR|PLAYING GAMES|
