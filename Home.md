@@ -26,7 +26,7 @@
 |Sl.No| Question| Answers| Objectives/Constraints/Functions|
 |--|--------|-------|---------------------------------|
 |1| Good morning, we want  stamping machine |Good morning|
-|2|what kind of machine  do you require?|we require semiautomatic |objective
+|2|what kind of machine  do you require?|we require semiautomatic machine |objective
 |3|what should be the budget of the machine?|below 5000rs|constraint
 |4|how many papers it should stamp per minute?| 3-4 papers per min |constraint
 |5|what  should be the size of the machine?| 2 *2 *2 ft| constraint
