@@ -1,7 +1,8 @@
  # MENTOR:
 
 
-![](https://github.com/B-Div/Team-3-repo/blob/main/Screenshot_20221224_205840.png)
+
+
 
 
  # UMA. PATIL 
