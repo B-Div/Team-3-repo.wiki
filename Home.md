@@ -92,12 +92,10 @@ Sl.No | Functions
 |-- | --|
 |1 | stamp the paper.
 |2 | stamping is done clean and tightly to ensure safety.
-|3 | indicate that process has been completed to the user
-|4 | Detect the paper
+
 
 Problem definition version 1.3 :-
-Design a semi-automatic paper stamping machine, which is able to do and hygienic stamping process, it should be portable and user-friendly. Machine must not exceed the dimension of 2 cubic feet, should be able to stamp at least paper (each A5 sheet) per minute, budget to build should not exceed Rs. 5000 . Machine should indicate the user after stamping process is completed and should not do stamp in case if paper is empty(Detect the paper)
-
+Design a semi-automatic paper stamping machine, which is able to do and hygienic stamping process, it should be portable and user-friendly. Machine must not exceed the dimension of 2 cubic feet, should be able to stamp at least paper (each A5 sheet) per minute, budget to build should not exceed Rs. 5000 .
 
 
 
