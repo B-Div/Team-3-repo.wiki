@@ -47,6 +47,7 @@
 2.6.2 Design  2:
 
 ![image](https://user-images.githubusercontent.com/120453677/219553360-bc6ac7b8-51ae-4d19-a3aa-a00b6b69fb03.png)
+
 2.6.3 Design  3:
 
 ![Screenshot 2022-12-28 202434 3](https://user-images.githubusercontent.com/120453677/209830568-4a7443cb-a372-4352-a02d-b5ef789765cc.png)
