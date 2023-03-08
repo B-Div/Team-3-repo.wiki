@@ -29,9 +29,8 @@
 # 2.5 Establishing Means –Morphological Chart:
 |SR.NO|SUBFUCTIONS|MEANS 1|MEANS 2|MEANS 3|
 |-----|-----------|--------------|----------------|--------------|
-|1|Release paper|conveyor belt <img src ="https://user-images.githubusercontent.com/120178716/223791898-dda05e33-5cb5-47ce-b30d-788178232180.jpeg" width = "150">
-||rotating mover |rolling conveyor |
-|2|hold paper |holder clip |clippers |two rubber rollers|
+|1|Release paper|conveyor belt <img src ="https://user-images.githubusercontent.com/120178716/223791898-dda05e33-5cb5-47ce-b30d-788178232180.jpeg" width = "150">||rotating mover <img src ="https://user-images.githubusercontent.com/120178716/223796474-3c74d365-4f67-461a-87fe-8de085b0f7fd.jpg" width = "120">|rolling conveyor <img src ="https://user-images.githubusercontent.com/120178716/223795199-8d58218b-5f2f-4904-b97d-566e0b6783e6.jpg" width = "150">|
+|2|hold paper |holder clip |<img src ="https://user-images.githubusercontent.com/120178716/223804227-ba256e93-4690-439d-bad7-d4d592caef60.jpg" width ="120">|------|two rubber rollers |<img src ="https://user-images.githubusercontent.com/120178716/223805197-9f34b81c-e6a2-42ad-b239-7ef366f9b982.jpg" width ="120">|
 |3|ink storage |ink pad |container|          |
 |4|stamping|rubber|copper|brass|
 |5|sense paper |infracted sensor |ultrasonic sensor |proximity sensor|
