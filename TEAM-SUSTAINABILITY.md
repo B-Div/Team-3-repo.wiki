@@ -6,6 +6,6 @@
 
 
 ## NIRANJAN'S SUSTAINBALITY
-<img src="https://user-images.githubusercontent.com/120178106/223609318-3a75c21d-d92e-42ac-9a02-4c9e1362c4a0.jpg?W=4000" height="300" width="300"/> 
+<img src="(https://user-images.githubusercontent.com/120178106/223609757-c6f54c29-019b-4699-9daf-b5af35781a41.jpg?W=4000" height="300" width="300"/>
 
 
