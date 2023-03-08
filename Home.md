@@ -8,7 +8,7 @@
 
 
 
- # DR.SATEESH HOSAMANE
+ # DR.SATEESH HOSAMANE.
 |SL.No|ROLL.No|NAME|PHOTO|ADDRESS|HOBBIES|
 |-----|-------|----|-----|-------|-------|
 |01|204|ANIKET.PATIL|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_145638.png)|YELLUR|PLAYING GAMES|
@@ -44,11 +44,11 @@ Table 2: Observation from a literature survey
 
 |Sl.No | Observation from Surveys | Requirements
 |------|--------------------------|-------------|
-|1 | Weight of Machine | It should be easy to carry and transportable
-|2 | No of operations | The machine should work fine for at least 8 to 10 attempts
-|3 | Cost | Machine should be built with minimum budget
-|4 | No of paper to be stamped | The machine should stamp 5 paper per minute
-|5 | Materials to be used | Materials used to build, must be non toxic and light weight
+|1 | Weight of Machine | It should be easy to carry and transport.
+|2 | No of operations | The machine should work fine for the given time of duty.
+|3 | Cost | Machine should be built with minimum budget.
+|4 | No of paper to be stamped | The machine should stamp 5 paper per minute.
+|5 | Materials to be used | Materials used to build, must be non toxic and light weight.
 
 # 1.3 Identifying Client's Objectives:
 
@@ -60,12 +60,12 @@ Step 1: Prepare a list of design objectives
 |-----| -----------|
 |1 | Machine should be Semi-automatic.
 |2 | Machine should be portable.
-|3 | Machine should be hygienic.
+|3 | Machine should be neat.
 |4 | Machine should be User-friendly.
 |5|stamp on A5 size paper.
 
 Problem definition version 1.1 :-
-Design a semi-automatic stamping machine, which is able to do  and hygienic stamping process ,it should be portable and user-friendly ,and  should be able to stamp on A 5 SHEET
+Design a semi-automatic stamping machine, which is able to do neat stamping process ,it should be portable and user-friendly ,and  should be able to stamp on A 5 SHEET.
 
 #  1.4 Identify constraints
 
@@ -84,7 +84,7 @@ Step 1: Prepare a list of design constraints
 |7 | consume 4kw
 
 Problem definition version 1.2 :-
-Design a semi-automatic paper stamping machine, which is able to do  and hygienic stamping process, it should be portable and user friendly Machine must not exceed the dimension of2 cubic ft. , should be able to stamp at least 4 stamps (each A5 sheet) per minute, budget to build should not exceed Rs.5000 .
+Design a semi-automatic paper stamping machine, which is able to do neat stamping process, it should be portable and user friendly Machine must not exceed the dimension of 2 cubic feet, should be able to stamp at least 4 stamps (each A5 sheet) per minute, budget to build should not exceed Rs.5000 .
 
 # 1.5 Establish Functions
 
@@ -95,11 +95,11 @@ Step 1: Prepare a list of design functions
 Sl.No | Functions
 |-- | --|
 |1 | stamp the paper.
-|2 | stamping is done clean and tightly to ensure safety.
+|2 | stamping is done clean and tidy to ensure safety.
 
 
 Problem definition version 1.3 :-
-Design a semi-automatic paper stamping machine, which is able to do and hygienic stamping process, it should be portable and user-friendly. Machine must not exceed the dimension of 2 cubic feet, should be able to stamp at least paper (each A5 sheet) per minute, budget to build should not exceed Rs. 5000 .
+Design a semi-automatic paper stamping machine, which is able to do neat stamping process, it should be portable and user-friendly. Machine must not exceed the dimension of 2 cubic feet, should be able to stamp at least paper (each A5 sheet) per minute, budget to build should not exceed Rs. 5000 .
 
 
 
