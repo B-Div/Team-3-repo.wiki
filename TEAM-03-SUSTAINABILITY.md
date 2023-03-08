@@ -5,7 +5,7 @@
 
 
 
-## 02.NIRANJAN'S SUSTAINBALITY
+## 02.NIRANJAN'S SUSTAINABILITY 
 <img src="https://user-images.githubusercontent.com/120178106/223610085-23d26ab1-5e77-4bc7-96c3-c3b3912341ab.jpg?W=4000" height="300" width="300"/>
 
 
