@@ -11,10 +11,9 @@
 
 # 2.2 Function tree
 
-![](https://github.com/B-Div/Team-3-repo/blob/main/Screenshot_20221223_215510.png)
-
+![WhatsApp Image 2023-03-09 at 20 52 06](https://user-images.githubusercontent.com/120453677/224074188-7323c12a-810e-4813-b7b4-f7bd8c3542fa.jpg)
  # 2.3 Functional Clustering:
-![CLUSTERING](https://user-images.githubusercontent.com/120453677/209825758-8ee29ad5-4150-4309-b037-856e4cd9fae3.png)
+![WhatsApp Image 2023-03-09 at 21 04 02](https://user-images.githubusercontent.com/120453677/224074345-81cfc969-374a-4bf8-8a2a-b5a49ea53f8c.jpg)
 
 
  # 2.4 Sub Systems Identified:
@@ -29,12 +28,11 @@
 # 2.5 Establishing Means –Morphological Chart:
 |SR.NO|SUBFUCTIONS|MEANS 1|MEANS 2|MEANS 3|
 |-----|-----------|--------------|----------------|--------------|
-|1|Release paper|conveyor belt <img src ="https://user-images.githubusercontent.com/120178716/223791898-dda05e33-5cb5-47ce-b30d-788178232180.jpeg" width = "150">||rotating mover <img src ="https://user-images.githubusercontent.com/120178716/223796474-3c74d365-4f67-461a-87fe-8de085b0f7fd.jpg" width = "120">|rolling conveyor <img src ="https://user-images.githubusercontent.com/120178716/223795199-8d58218b-5f2f-4904-b97d-566e0b6783e6.jpg" width = "150">|
+|1|Release paper|conveyor belt <img src ="https://user-images.githubusercontent.com/120178716/223791898-dda05e33-5cb5-47ce-b30d-788178232180.jpeg" width = "150">||[image](https://user-images.githubusercontent.com/120453677/224076948-9414c88b-2690-4a5b-ad9c-007d02f067a5.png)|rolling conveyor <img src ="https://user-images.githubusercontent.com/120178716/223795199-8d58218b-5f2f-4904-b97d-566e0b6783e6.jpg" width = "150">|
 |2|hold paper |holder clip <img src ="https://user-images.githubusercontent.com/120178716/223804227-ba256e93-4690-439d-bad7-d4d592caef60.jpg" width ="120">| |two rubber rollers <img src ="https://user-images.githubusercontent.com/120178716/223805197-9f34b81c-e6a2-42ad-b239-7ef366f9b982.jpg" width ="120">|
 |3|ink storage |ink pad <img src ="https://user-images.githubusercontent.com/120178716/223936391-145acc9e-40be-4990-9a59-ad531be3a085.jpg" width ="120">||container <img src ="https://user-images.githubusercontent.com/120178716/223936758-3ad1e77e-b217-409b-9eb5-bbde9692414a.jpg" width ="120"> |        |
-|4|stamping|rubber <img src ="https://user-images.githubusercontent.com/120178716/223937391-abab0f60-803a-450c-b9ff-2c04ce5ca6f9.jpg" width ="120"> |copper <img src ="https://user-images.githubusercontent.com/120178716/223938081-f9bd22ec-3c1b-4cc8-b81f-2a849be62353.jpg" width ="110">|brass <img src ="https://user-images.githubusercontent.com/120178716/223938356-5f7c8629-b4fb-450b-9bd9-9920fd4f4874.jpg" width ="110">|
-|5|sense paper |infracted sensor <img src ="https://user-images.githubusercontent.com/120178716/223938606-d571aaaf-70b9-4767-9cbe-9f1750508dc2.jpg" width ="120">|ultrasonic sensor <img src ="https://user-images.githubusercontent.com/120178716/223938865-ceb7dacc-44be-4f2c-bf26-86f978b0826b.jpg" width ="120">|proximity sensor <img src ="https://user-images.githubusercontent.com/120178716/223939125-a27ad926-0dd9-4c54-b0b6-c30ef465705e.jpg" width ="110">|
-|6|process complete indication |led indicator <img src ="https://user-images.githubusercontent.com/120178716/223939445-0cdc9a74-ee11-4402-88d0-7b5d27e8471d.jpg" width ="110">|led screen <img src ="https://user-images.githubusercontent.com/120178716/223939727-11db35b4-eccd-44b2-bcdd-e5a301a36c34.jpg" width ="110"> |speaker <img src ="https://user-images.githubusercontent.com/120178716/223939965-3b820b83-355a-4848-9c06-6492885caccd.jpg" width ="110">|
+|4|stamping|rubber <img src ="https://user-images.githubusercontent.com/120178716/223937391-abab0f60-803a-450c-b9ff-2c04ce5ca6f9.jpg" width ="120"> |copper <img src ="https://user-images.githubusercontent.com/120178716/223938081-f9bd22ec-3c1b-4cc8-b81f-2a849be62353.jpg" width ="110">|![image](https://user-images.githubusercontent.com/120453677/224076088-d1e02587-6453-4c26-8e0d-b706f34c6e5e.png)
+
 
 
 # 2.6 Concept Generation:
