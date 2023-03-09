@@ -11,7 +11,7 @@
  # DR.SATEESH HOSAMANE.
 |SL.No|ROLL.No|NAME|PHOTO|ADDRESS|HOBBIES|
 |-----|-------|----|-----|-------|-------|
-|01|204|ANIKET.PATIL|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_145638.png)|YELLUR|PLAYING GAMES|
+|01|204|ANIKET.PATIL|![image](https://user-images.githubusercontent.com/120453677/224055187-24dc58e2-53f5-4560-b168-15ec04766e01.png)|YELLUR|PLAYING GAMES|
 |02|227|NIVEDITA.KAMBLE|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_145606.png)|NIPANI|TRAVELLING|READING|
 |03|210|NIRANJAN.J|<img width="143" alt="image" src="https://user-images.githubusercontent.com/120178106/223624737-edeef6df-77e0-47b7-9ede-4411f9c10c46.png">|BELAGAVI|DRAWING, PAINTING|
 |04|207|INZAMAM IMTIYAZ GHORI|![](https://github.com/Patilaniket2/Aniket1/blob/main/Screenshot_20221213_183449.png)|BELGAVI|BIKE RIDING|
