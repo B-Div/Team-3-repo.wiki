@@ -1,4 +1,4 @@
-## CALCULATIONS OF DC MOTOR                                                                                                                                         
+## CALCULATIONS OF DC MOTOR:                                                                                                                                         
 d=1.188                                                                                                                                                         
 v=103.399                                                                                                                                                    
 =12.2827g                                                                                                                                                    
@@ -9,7 +9,7 @@ T=F×r
 T=1.7787                                                                                                                                                          
                                                                                                                                                              
 
-##   CALCULATIONS OF AN ADAPTOR                                                                                                                                                                                                                                                           
+##   CALCULATIONS OF AN ADAPTOR:                                                                                                                                                                                                                                                           
 Assume that weight of the motor is 300g,                                                                                                                         
                2DC=12, 300µA                                                                                                                                 
                300×2=600mA                                                                                                                                        
@@ -20,7 +20,7 @@ Factor of safety=1.5
 =12V                                                                                                                                                            
 Therefore 12V adaptor is required.                                                                                                                                 
 
-## CALCULATIONS OF CARBON FOOTPRINT                                                                                                                                
+## CALCULATIONS OF CARBON FOOTPRINT:                                                                                                                                
 Usage in a day=11.17×5h                                                                                                                                          
                             =55.885w/h                                                                                                                           
 =55.885/100                                                                                                                                                       
@@ -30,9 +30,9 @@ Yearly usage=0.558×365 days
 Yearly money  spent=203.67×4₨                                                                                                                                    
                                       =814.68₨                                                                                                                    
 Yearly carbon footprint=203.67×0.82                                                                                                                          
-                                          =167.0094Kg of CO2                                                                                                     
+                                          =167.0094 kg of CO2                                                                                                   
                                                                                                                                                              
-## POWER FACTOR CALCULATIONS                                                                                                                                       
+## POWER FACTOR CALCULATIONS:                                                                                                                                       
 P=2ΠNT/60                                                                                                                                                           
 P=2×3.142π60×1.7787/60                                                                                                                                       
 p=11.1773508W  
